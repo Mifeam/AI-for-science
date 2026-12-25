@@ -1,0 +1,15 @@
+{
+  "library": "single_tanh",
+  "decay": true,
+  "m_range": [
+    12,
+    12
+  ],
+  "knee_degree": 0,
+  "two_stage": "freeze",
+  "k_temperature": true,
+  "scale_mode": "oob_window",
+  "window_kernel": "triangular",
+  "window_h": 0.15,
+  "window_lambda": 5
+}

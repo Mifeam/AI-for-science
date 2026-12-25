@@ -1,0 +1,13 @@
+{
+  "dataset": "LLM-SR stressstrain",
+  "upstream_commit": "41c212312df6c16d936c9cb395356a62774c47e3",
+  "repository": "https://github.com/deep-symbolic-mathematics/LLM-SR",
+  "paper": "https://openreview.net/forum?id=m2nmp8P5in",
+  "original_data": "https://doi.org/10.17632/rd6jm9tyb6.1",
+  "data_license": "CC BY 4.0",
+  "sha256": {
+    "train.csv": "6b850acb3567b10ccadb0d57cda3d7926297846f30be35ca1bc258b1c135fa73",
+    "test_id.csv": "c970b8142c98b0fc7c387c7a1ab011a739150f7c5997e40a5dee5236ec231f5a",
+    "test_ood.csv": "0f53c2d5ca25069b2b2febf730a59514a841276a4f9d71fbd564fb445fe73b04"
+  }
+}
